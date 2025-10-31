@@ -4,88 +4,11 @@ import { Github } from "lucide-react";
 
 const contributors = [
   {
-    name: "Alex Chen",
-    role: "Core Maintainer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
-    github: "alexchen",
-    contributions: 1247
-  },
-  {
-    name: "Sarah Mitchell",
-    role: "Lead Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
-    github: "sarahmitchell",
-    contributions: 983
-  },
-  {
-    name: "Marcus Johnson",
-    role: "Core Maintainer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus",
-    github: "marcusj",
-    contributions: 876
-  },
-  {
-    name: "Emily Rodriguez",
-    role: "Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emily",
-    github: "emilyrodriguez",
-    contributions: 654
-  },
-  {
-    name: "David Kim",
-    role: "Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
-    github: "davidkim",
-    contributions: 543
-  },
-  {
-    name: "Jessica Taylor",
-    role: "Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jessica",
-    github: "jesstaylor",
-    contributions: 421
-  },
-  {
-    name: "Ryan Patel",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Ryan",
-    github: "ryanpatel",
-    contributions: 312
-  },
-  {
-    name: "Olivia Brown",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Olivia",
-    github: "oliviabrown",
-    contributions: 287
-  },
-  {
-    name: "James Wilson",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=James",
-    github: "jameswilson",
-    contributions: 234
-  },
-  {
-    name: "Sophia Lee",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sophia",
-    github: "sophialee",
-    contributions: 198
-  },
-  {
-    name: "Michael Garcia",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael",
-    github: "michaelgarcia",
-    contributions: 176
-  },
-  {
-    name: "Emma Anderson",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emma",
-    github: "emmaanderson",
-    contributions: 143
+    name: "bianca rosa",
+    role: "founder",
+    avatar: "https://avatars.githubusercontent.com/u/1480558?v=4",
+    github: "biancarosa",
+    contributions: 221
   }
 ];
 
@@ -103,17 +26,17 @@ export function Contributors() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
         <div className="text-center mb-12">
-          <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)]">Contributors</h2>
+          <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)]">contributors</h2>
           <p className="text-gray-400">
-            Amazing people who make chaOSSlabs possible
+            chaotic minds
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-6">
+        <div className="flex justify-center">
           {contributors.map((contributor, index) => (
-            <Card 
-              key={index} 
-              className="bg-gradient-to-br from-[#1a1a1a] to-[#0f0f0f] border-orange-500/20 hover:border-orange-500/40 transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,107,53,0.2)] group"
+            <Card
+              key={index}
+              className="bg-gradient-to-br from-[#1a1a1a] to-[#0f0f0f] border-orange-500/20 hover:border-orange-500/40 transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,107,53,0.2)] group max-w-xs"
             >
               <CardContent className="pt-6 text-center">
                 <div className="relative mb-3 inline-block">
@@ -127,7 +50,7 @@ export function Contributors() {
                 </div>
                 <h3 className="mb-1 text-white">{contributor.name}</h3>
                 <p className="text-gray-400 mb-2">{contributor.role}</p>
-                <a 
+                <a
                   href={`https://github.com/${contributor.github}`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -136,26 +59,20 @@ export function Contributors() {
                   <Github className="w-4 h-4" />
                   <span>@{contributor.github}</span>
                 </a>
-                <p className="text-gray-500 mt-2">
-                  {contributor.contributions.toLocaleString()} commits
-                </p>
               </CardContent>
             </Card>
           ))}
         </div>
 
         <div className="text-center mt-12">
-          <p className="text-gray-400 mb-4">
-            + 250 more contributors across all projects
-          </p>
-          <a 
+          <a
             href="https://github.com/chaosslabs"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-orange-400 hover:text-orange-300 transition-colors group"
           >
             <span className="border-b border-orange-500/30 group-hover:border-orange-400 transition-colors">
-              View all on GitHub
+              view all on github
             </span>
             <Github className="w-4 h-4 group-hover:animate-pulse" />
           </a>

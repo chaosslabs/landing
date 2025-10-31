@@ -1,4 +1,4 @@
-import { Github, Flame } from "lucide-react";
+import { Github } from "lucide-react";
 
 export function SimpleHero() {
   return (
@@ -14,14 +14,8 @@ export function SimpleHero() {
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,107,53,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,107,53,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 z-10">
-        <div className="inline-flex items-center gap-2 px-4 py-1 bg-gradient-to-r from-orange-500/20 to-red-500/20 border border-orange-500/30 text-orange-400 rounded-full mb-6 backdrop-blur-sm font-mono text-xs">
-          <Flame className="w-4 h-4 animate-flicker" />
-          <span>$ ./ideas_to_software</span>
-          <Flame className="w-4 h-4 animate-flicker" />
-        </div>
-
         <h1 className="mb-4 text-white drop-shadow-[0_0_30px_rgba(255,107,53,0.5)] font-mono">
-          cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500 tracking-wider">OSS</span>labs
+          cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500 tracking-wider">oss</span>labs
         </h1>
 
         <p className="text-orange-400 font-mono text-2xl mb-6 drop-shadow-[0_0_20px_rgba(255,107,53,0.4)]">
@@ -29,8 +23,8 @@ export function SimpleHero() {
         </p>
 
         <p className="text-gray-300 max-w-2xl mx-auto mb-8 drop-shadow-lg text-lg">
-          An ideas incubator that turns experimental concepts into open source software.
-          We embrace the chaos of building—testing ideas in the forge, shipping fast, and building in public.
+          an ideas incubator that turns experimental concepts into open source software.
+          we embrace the chaos of building—testing ideas in the forge, shipping fast, and building in public.
         </p>
 
         <a
@@ -41,7 +35,7 @@ export function SimpleHero() {
         >
           <Github className="w-5 h-5 text-orange-400 group-hover:animate-pulse" />
           <span>
-            $ git clone github.com/chaosslabs
+            github.com/chaosslabs
           </span>
         </a>
       </div>
