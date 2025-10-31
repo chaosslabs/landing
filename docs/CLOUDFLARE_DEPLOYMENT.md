@@ -12,12 +12,6 @@ This document explains how to deploy the Chaoss Labs landing page to Cloudflare 
 
 The following files have been configured for Cloudflare Pages deployment:
 
-### `wrangler.toml`
-Main Cloudflare configuration file that specifies:
-- Project name: `chaoss-labs-landing`
-- Build output directory: `build`
-- Build command: `npm run build`
-
 ### `.node-version`
 Specifies Node.js version 20 for consistent builds.
 
@@ -27,9 +21,9 @@ Handles client-side routing for the React SPA by redirecting all routes to `inde
 ### `vite.config.ts`
 Updated to explicitly set `publicDir: 'public'` to ensure the `_redirects` file is copied to the build output.
 
-## Deployment Methods
+## Deployment Setup
 
-### Method 1: Automatic Deployment via Git Integration (Recommended)
+### Automatic Deployment via Git Integration
 
 1. **Connect Repository to Cloudflare Pages:**
    - Go to [Cloudflare Dashboard](https://dash.cloudflare.com/)
@@ -48,27 +42,21 @@ Updated to explicitly set `publicDir: 'public'` to ensure the `_redirects` file 
    - Cloudflare will automatically build and deploy your site
    - Future commits to the connected branch will trigger automatic deployments
 
-### Method 2: Manual Deployment via Wrangler CLI
+### Alternative: Direct Upload via Wrangler CLI (Optional)
 
-1. **Install Wrangler:**
-   ```bash
-   npm install -g wrangler
-   ```
+If you prefer manual deployments or need to deploy from your local machine:
 
-2. **Authenticate:**
-   ```bash
-   wrangler login
-   ```
+```bash
+# Install Wrangler globally
+npm install -g wrangler
 
-3. **Build the project:**
-   ```bash
-   npm run build
-   ```
+# Login to Cloudflare
+wrangler login
 
-4. **Deploy to Cloudflare Pages:**
-   ```bash
-   wrangler pages deploy build --project-name=chaoss-labs-landing
-   ```
+# Build and deploy
+npm run build
+wrangler pages deploy build --project-name=chaoss-labs-landing
+```
 
 ## Build Process
 
@@ -82,14 +70,10 @@ The build process:
 
 If your application requires environment variables:
 
-1. **Via Cloudflare Dashboard:**
-   - Go to your project in Cloudflare Pages
-   - Navigate to "Settings" → "Environment variables"
-   - Add variables for production and/or preview environments
-
-2. **Via Wrangler:**
-   - Add to `wrangler.toml` under `[vars]` section (for non-sensitive values)
-   - Use Cloudflare secrets for sensitive values
+- Go to your project in Cloudflare Pages
+- Navigate to "Settings" → "Environment variables"
+- Add variables for production and/or preview environments
+- For sensitive values, use the "Encrypted" option when adding variables
 
 ## Custom Domain
 
@@ -123,4 +107,4 @@ To set up a custom domain:
 
 - [Cloudflare Pages Documentation](https://developers.cloudflare.com/pages/)
 - [Vite Deployment Guide](https://vitejs.dev/guide/static-deploy.html)
-- [Wrangler CLI Documentation](https://developers.cloudflare.com/workers/wrangler/)
+- [Cloudflare Pages Git Integration](https://developers.cloudflare.com/pages/get-started/git-integration/)
