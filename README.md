@@ -8,4 +8,13 @@
   Run `npm i` to install the dependencies.
 
   Run `npm run dev` to start the development server.
+
+  ## Deployment
+
+  This project is configured to automatically deploy to Vercel using GitHub Actions.
+
+  - **Production deployments**: Automatically deploy when pushing to the `main` branch
+  - **Preview deployments**: Automatically created for all pull requests
+
+  For setup instructions, see [.github/VERCEL_SETUP.md](.github/VERCEL_SETUP.md).
   
