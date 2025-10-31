@@ -12,13 +12,13 @@ export function SimpleFooter() {
             <div className="w-8 h-8 bg-gradient-to-br from-orange-500 to-red-500 rounded-lg flex items-center justify-center shadow-[0_0_20px_rgba(255,107,53,0.4)]">
               <Flame className="w-5 h-5 text-white animate-flicker" />
             </div>
-            <span className="text-white">
-              cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-400">OSS</span>labs
+            <span className="text-white font-mono">
+              cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-400 tracking-wider">OSS</span>labs
             </span>
           </div>
 
-          <div className="flex items-center gap-2 text-gray-400">
-            Made with <Heart className="w-4 h-4 text-red-500 fill-red-500 animate-pulse" /> by the OSS community
+          <div className="flex items-center gap-2 text-gray-400 font-mono text-sm">
+            Built in public <Flame className="w-4 h-4 text-orange-500 animate-flicker" /> Shipped fast
           </div>
 
           <div className="flex items-center gap-6">
@@ -39,8 +39,8 @@ export function SimpleFooter() {
           </div>
         </div>
 
-        <div className="border-t border-orange-500/10 mt-8 pt-8 text-center text-gray-500">
-          © 2025 chaOSSlabs. All projects released under MIT License.
+        <div className="border-t border-orange-500/10 mt-8 pt-8 text-center text-gray-500 font-mono text-xs">
+          © 2025 chaOSSlabs · All projects released under MIT License · Built with ❤️ and chaos
         </div>
       </div>
     </footer>

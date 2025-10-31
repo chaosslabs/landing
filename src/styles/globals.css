@@ -1,7 +1,10 @@
 @custom-variant dark (&:is(.dark *));
 
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
 :root {
   --font-size: 16px;
+  --font-mono: 'JetBrains Mono', monospace;
   --background: #0a0a0a;
   --foreground: #ffffff;
   --card: #1a1a1a;

@@ -76,9 +76,11 @@ export function ProjectPortfolio() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
         <div className="text-center mb-12">
-          <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)]">Our Projects</h2>
-          <p className="text-gray-400">
-            Open source tools we've built for the developer community
+          <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)] font-mono">
+            <span className="text-orange-400 font-mono text-sm">&gt;</span> shipped from the forge
+          </h2>
+          <p className="text-gray-400 font-mono text-sm">
+            # Ideas tested by fire, refined in chaos, released as open source
           </p>
         </div>
 
