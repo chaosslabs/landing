@@ -14,30 +14,34 @@ export function SimpleHero() {
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,107,53,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,107,53,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 z-10">
-        <div className="inline-flex items-center gap-2 px-4 py-1 bg-gradient-to-r from-orange-500/20 to-red-500/20 border border-orange-500/30 text-orange-400 rounded-full mb-6 backdrop-blur-sm">
+        <div className="inline-flex items-center gap-2 px-4 py-1 bg-gradient-to-r from-orange-500/20 to-red-500/20 border border-orange-500/30 text-orange-400 rounded-full mb-6 backdrop-blur-sm font-mono text-xs">
           <Flame className="w-4 h-4 animate-flicker" />
-          <span>Chaos + OSS</span>
+          <span>$ ./ideas_to_software</span>
           <Flame className="w-4 h-4 animate-flicker" />
         </div>
-        
-        <h1 className="mb-6 text-white drop-shadow-[0_0_30px_rgba(255,107,53,0.5)]">
-          cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500">OSS</span>labs
+
+        <h1 className="mb-4 text-white drop-shadow-[0_0_30px_rgba(255,107,53,0.5)] font-mono">
+          cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500 tracking-wider">OSS</span>labs
         </h1>
-        
-        <p className="text-gray-300 max-w-2xl mx-auto mb-8 drop-shadow-lg">
-          We build open source software that developers love. 
-          Our mission is to create tools that make development more enjoyable and productive.
+
+        <p className="text-orange-400 font-mono text-2xl mb-6 drop-shadow-[0_0_20px_rgba(255,107,53,0.4)]">
+          forged in chaos
         </p>
 
-        <a 
-          href="https://github.com/chaosslabs" 
-          target="_blank" 
+        <p className="text-gray-300 max-w-2xl mx-auto mb-8 drop-shadow-lg text-lg">
+          An ideas incubator that turns experimental concepts into open source software.
+          We embrace the chaos of building—testing ideas in the forge, shipping fast, and building in public.
+        </p>
+
+        <a
+          href="https://github.com/chaosslabs"
+          target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 text-gray-300 hover:text-orange-400 transition-colors group"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-orange-500/10 to-red-500/10 border border-orange-500/30 text-gray-300 hover:text-orange-300 hover:border-orange-500/60 transition-all duration-300 rounded-lg group font-mono text-sm hover:shadow-[0_0_20px_rgba(255,107,53,0.2)]"
         >
-          <Github className="w-5 h-5 group-hover:animate-pulse" />
-          <span className="border-b border-gray-600 group-hover:border-orange-400 transition-colors">
-            github.com/chaosslabs
+          <Github className="w-5 h-5 text-orange-400 group-hover:animate-pulse" />
+          <span>
+            $ git clone github.com/chaosslabs
           </span>
         </a>
       </div>
