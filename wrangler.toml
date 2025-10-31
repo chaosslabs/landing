@@ -1,0 +1,12 @@
+name = "chaoss-labs-landing"
+compatibility_date = "2025-10-31"
+
+# Pages configuration
+pages_build_output_dir = "build"
+
+[build]
+command = "npm run build"
+
+[build.upload]
+format = "directory"
+dir = "build"
