@@ -32,11 +32,11 @@ export function Contributors() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-6">
+        <div className="flex justify-center">
           {contributors.map((contributor, index) => (
-            <Card 
-              key={index} 
-              className="bg-gradient-to-br from-[#1a1a1a] to-[#0f0f0f] border-orange-500/20 hover:border-orange-500/40 transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,107,53,0.2)] group"
+            <Card
+              key={index}
+              className="bg-gradient-to-br from-[#1a1a1a] to-[#0f0f0f] border-orange-500/20 hover:border-orange-500/40 transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,107,53,0.2)] group max-w-xs"
             >
               <CardContent className="pt-6 text-center">
                 <div className="relative mb-3 inline-block">
@@ -50,7 +50,7 @@ export function Contributors() {
                 </div>
                 <h3 className="mb-1 text-white">{contributor.name}</h3>
                 <p className="text-gray-400 mb-2">{contributor.role}</p>
-                <a 
+                <a
                   href={`https://github.com/${contributor.github}`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -59,9 +59,6 @@ export function Contributors() {
                   <Github className="w-4 h-4" />
                   <span>@{contributor.github}</span>
                 </a>
-                <p className="text-gray-500 mt-2">
-                  {contributor.contributions.toLocaleString()} commits
-                </p>
               </CardContent>
             </Card>
           ))}
