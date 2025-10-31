@@ -4,88 +4,11 @@ import { Github } from "lucide-react";
 
 const contributors = [
   {
-    name: "Alex Chen",
-    role: "Core Maintainer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
-    github: "alexchen",
-    contributions: 1247
-  },
-  {
-    name: "Sarah Mitchell",
-    role: "Lead Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
-    github: "sarahmitchell",
-    contributions: 983
-  },
-  {
-    name: "Marcus Johnson",
-    role: "Core Maintainer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Marcus",
-    github: "marcusj",
-    contributions: 876
-  },
-  {
-    name: "Emily Rodriguez",
-    role: "Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emily",
-    github: "emilyrodriguez",
-    contributions: 654
-  },
-  {
-    name: "David Kim",
-    role: "Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
-    github: "davidkim",
-    contributions: 543
-  },
-  {
-    name: "Jessica Taylor",
-    role: "Developer",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jessica",
-    github: "jesstaylor",
-    contributions: 421
-  },
-  {
-    name: "Ryan Patel",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Ryan",
-    github: "ryanpatel",
-    contributions: 312
-  },
-  {
-    name: "Olivia Brown",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Olivia",
-    github: "oliviabrown",
-    contributions: 287
-  },
-  {
-    name: "James Wilson",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=James",
-    github: "jameswilson",
-    contributions: 234
-  },
-  {
-    name: "Sophia Lee",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sophia",
-    github: "sophialee",
-    contributions: 198
-  },
-  {
-    name: "Michael Garcia",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael",
-    github: "michaelgarcia",
-    contributions: 176
-  },
-  {
-    name: "Emma Anderson",
-    role: "Contributor",
-    avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Emma",
-    github: "emmaanderson",
-    contributions: 143
+    name: "bianca rosa",
+    role: "Founder",
+    avatar: "https://avatars.githubusercontent.com/u/1480558?v=4",
+    github: "biancarosa",
+    contributions: 221
   }
 ];
 
@@ -145,10 +68,7 @@ export function Contributors() {
         </div>
 
         <div className="text-center mt-12">
-          <p className="text-gray-400 mb-4">
-            + 250 more contributors across all projects
-          </p>
-          <a 
+          <a
             href="https://github.com/chaosslabs"
             target="_blank"
             rel="noopener noreferrer"
