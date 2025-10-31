@@ -28,7 +28,7 @@ export function Contributors() {
         <div className="text-center mb-12">
           <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)]">Contributors</h2>
           <p className="text-gray-400">
-            Amazing people who make chaOSSlabs possible
+            chaotic minds
           </p>
         </div>
 

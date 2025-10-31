@@ -14,12 +14,6 @@ export function SimpleHero() {
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,107,53,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,107,53,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 z-10">
-        <div className="inline-flex items-center gap-2 px-4 py-1 bg-gradient-to-r from-orange-500/20 to-red-500/20 border border-orange-500/30 text-orange-400 rounded-full mb-6 backdrop-blur-sm font-mono text-xs">
-          <img src="https://avatars.githubusercontent.com/u/241243078?s=400&u=9d4cb3d3455518c43c87fafa5219e50001bedd57&v=4" alt="chaOSSlabs logo" className="w-4 h-4 animate-flicker" />
-          <span>$ ./ideas_to_software</span>
-          <img src="https://avatars.githubusercontent.com/u/241243078?s=400&u=9d4cb3d3455518c43c87fafa5219e50001bedd57&v=4" alt="chaOSSlabs logo" className="w-4 h-4 animate-flicker" />
-        </div>
-
         <h1 className="mb-4 text-white drop-shadow-[0_0_30px_rgba(255,107,53,0.5)] font-mono">
           cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500 tracking-wider">OSS</span>labs
         </h1>
@@ -41,7 +35,7 @@ export function SimpleHero() {
         >
           <Github className="w-5 h-5 text-orange-400 group-hover:animate-pulse" />
           <span>
-            $ git clone github.com/chaosslabs
+            github.com/chaosslabs
           </span>
         </a>
       </div>
