@@ -5,7 +5,7 @@ import { Github } from "lucide-react";
 const contributors = [
   {
     name: "bianca rosa",
-    role: "Founder",
+    role: "founder",
     avatar: "https://avatars.githubusercontent.com/u/1480558?v=4",
     github: "biancarosa",
     contributions: 221
@@ -26,7 +26,7 @@ export function Contributors() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
         <div className="text-center mb-12">
-          <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)]">Contributors</h2>
+          <h2 className="mb-4 text-white drop-shadow-[0_0_20px_rgba(255,107,53,0.3)]">contributors</h2>
           <p className="text-gray-400">
             chaotic minds
           </p>
@@ -72,7 +72,7 @@ export function Contributors() {
             className="inline-flex items-center gap-2 text-orange-400 hover:text-orange-300 transition-colors group"
           >
             <span className="border-b border-orange-500/30 group-hover:border-orange-400 transition-colors">
-              View all on GitHub
+              view all on github
             </span>
             <Github className="w-4 h-4 group-hover:animate-pulse" />
           </a>

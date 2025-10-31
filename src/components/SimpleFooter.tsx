@@ -9,7 +9,7 @@ export function SimpleFooter() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2 text-gray-400 font-mono text-sm">
-            Built in public <Flame className="w-4 h-4 text-orange-500 animate-flicker" /> Shipped fast
+            built in public <Flame className="w-4 h-4 text-orange-500 animate-flicker" /> shipped fast
           </div>
 
           <div className="flex items-center gap-6">
@@ -25,7 +25,7 @@ export function SimpleFooter() {
         </div>
 
         <div className="border-t border-orange-500/10 mt-8 pt-8 text-center text-gray-500 font-mono text-xs">
-          © 2025 chaOSSlabs · All projects released under MIT License · Built with ❤️ and chaos
+          © 2025 chaosslabs · all projects released under mit license · built with ❤️ and chaos
         </div>
       </div>
     </footer>

@@ -15,7 +15,7 @@ export function SimpleHero() {
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 z-10">
         <h1 className="mb-4 text-white drop-shadow-[0_0_30px_rgba(255,107,53,0.5)] font-mono">
-          cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500 tracking-wider">OSS</span>labs
+          cha<span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 via-red-500 to-amber-500 tracking-wider">oss</span>labs
         </h1>
 
         <p className="text-orange-400 font-mono text-2xl mb-6 drop-shadow-[0_0_20px_rgba(255,107,53,0.4)]">
@@ -23,8 +23,8 @@ export function SimpleHero() {
         </p>
 
         <p className="text-gray-300 max-w-2xl mx-auto mb-8 drop-shadow-lg text-lg">
-          An ideas incubator that turns experimental concepts into open source software.
-          We embrace the chaos of building—testing ideas in the forge, shipping fast, and building in public.
+          an ideas incubator that turns experimental concepts into open source software.
+          we embrace the chaos of building—testing ideas in the forge, shipping fast, and building in public.
         </p>
 
         <a
