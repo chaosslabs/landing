@@ -1,4 +1,4 @@
-import { Github, Twitter, Heart, Flame } from "lucide-react";
+import { Github, Heart, Flame } from "lucide-react";
 
 export function SimpleFooter() {
   return (
@@ -22,19 +22,13 @@ export function SimpleFooter() {
           </div>
 
           <div className="flex items-center gap-6">
-            <a 
-              href="https://github.com/chaosslabs" 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            <a
+              href="https://github.com/chaosslabs"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-orange-400 transition-colors group"
             >
               <Github className="w-5 h-5 group-hover:animate-pulse" />
-            </a>
-            <a 
-              href="#" 
-              className="hover:text-orange-400 transition-colors group"
-            >
-              <Twitter className="w-5 h-5 group-hover:animate-pulse" />
             </a>
           </div>
         </div>
