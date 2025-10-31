@@ -7,7 +7,7 @@ export default function App() {
   return (
     <div className="min-h-screen">
       <SimpleHero />
-      <ProjectPortfolio />
+      {/* <ProjectPortfolio /> */}
       <Contributors />
       <SimpleFooter />
     </div>
