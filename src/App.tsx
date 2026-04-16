@@ -1,13 +1,13 @@
 import { SimpleHero } from "./components/SimpleHero";
-import { ProjectPortfolio } from "./components/ProjectPortfolio";
+import { Manifesto } from "./components/Manifesto";
 import { Contributors } from "./components/Contributors";
 import { SimpleFooter } from "./components/SimpleFooter";
 
 export default function App() {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-[#050505]">
       <SimpleHero />
-      {/* <ProjectPortfolio /> */}
+      <Manifesto />
       <Contributors />
       <SimpleFooter />
     </div>
